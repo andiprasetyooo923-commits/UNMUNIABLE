@@ -39,4 +39,4 @@ If you haven't installed Termux yet, download it here:
 Clone this repository once, then open the folder of the project you want to use:
 
 ```bash
-git.clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
+git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
