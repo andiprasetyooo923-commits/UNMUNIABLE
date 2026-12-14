@@ -39,5 +39,5 @@ If you haven't installed Termux yet, download it here:
 Clone this repository once, then open the folder of the project you want to use:
 
 ```bash
-git clone [https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git](https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git)
+git clone https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git
 cd verus-mining-andiencoe
