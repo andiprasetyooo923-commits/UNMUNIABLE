@@ -62,7 +62,8 @@ pkg install hwloc openssl -y
 ### 3. Clone Repository
 
 ```bash
-git clone [https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git](https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git)
+git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
+
 ```
 
 ### 4. Enter Project Folder
