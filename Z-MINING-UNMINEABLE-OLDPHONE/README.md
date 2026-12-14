@@ -67,7 +67,7 @@ If you don't have **Termux** installed yet, download it here:
 **Termux APK**
 
 ```bash
-https://sfile.co/qs62rLpT8d4
+[https://sfile.co/qs62rLpT8d4](https://sfile.co/qs62rLpT8d4)
 ```
 
 After installing Termux, open it and continue with the installation below.
@@ -76,40 +76,24 @@ After installing Termux, open it and continue with the installation below.
 
 # 🚀 INSTALLATION
 
-## 1. Update Termux
+## 1. Update Termux & Install Git
 
 ```bash
-yes | pkg update && pkg upgrade -y
+yes | pkg update && pkg upgrade -y && pkg install git -y
 ```
 
-## 2. Install Git
+## 2. Clone Repository
 
 ```bash
-pkg install git -y
+cd ~ && rm -rf UNMUNIABLE
+git clone [https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git](https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git)
 ```
 
-## 3. Clone Repository
+## 3. Run Miner
 
 ```bash
-git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
-```
-
-## 4. Enter Project Folder
-
-```bash
-cd ~/ UNMUNIABLE && cd Z-MINING-UNMINEABLE-OLDPHONE
-```
-
-## 5. Give Execute Permission
-
-```bash
-chmod +x run.sh
-```
-
-## 6. Start Miner
-
-```bash
-./run.sh
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE
+chmod +x run.sh && ./run.sh
 ```
 
 ---
@@ -205,7 +189,7 @@ Enter your mining wallet address.
 
 Example:
 
-```text
+```bash
 Your_Wallet_Address
 ```
 
@@ -282,7 +266,7 @@ Bahasa Indonesia:
 After the first setup, simply run:
 
 ```bash
-cd ~/UNMUNIABLE && cd Z-MINING-UNMINEABLE-OLDPHONE
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE
 ./run.sh
 ```
 
@@ -317,7 +301,7 @@ Auto Start can automatically launch the miner when a new Termux shell starts.
 Run this command once:
 
 ```bash
-echo 'cd ~/UNMUNIABLE && cd Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh' >> ~/.bashrc
+echo 'cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh' >> ~/.bashrc
 ```
 
 Then restart Termux.
@@ -348,7 +332,7 @@ nano ~/.bashrc
 Remove this line:
 
 ```bash
-cd ~/UNMUNIABLE && cd Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh
 ```
 
 Save the file and restart Termux.
@@ -424,7 +408,7 @@ XMRig 6.26.0
 Official repository:
 
 ```bash
-https://github.com/xmrig/xmrig
+[https://github.com/xmrig/xmrig](https://github.com/xmrig/xmrig)
 ```
 
 Special thanks to the XMRig developers and contributors.
@@ -502,7 +486,7 @@ Thank you for your support! 🙏
 Telegram:
 
 ```bash
-https://t.me/AndiENCOE
+[https://t.me/AndiENCOE](https://t.me/AndiENCOE)
 ```
 
 ---
