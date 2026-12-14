@@ -85,8 +85,10 @@ yes | pkg update && pkg upgrade -y && pkg install git -y
 ## 2. Clone Repository
 
 ```bash
-cd ~ && rm -rf UNMUNIABLE
-git clone [https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git](https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git)
+cd ~
+rm -rf UNMUNIABLE
+git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
+
 ```
 
 ## 3. Run Miner
