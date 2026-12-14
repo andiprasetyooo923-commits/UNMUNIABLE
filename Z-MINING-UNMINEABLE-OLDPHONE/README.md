@@ -91,13 +91,13 @@ pkg install git -y
 ## 3. Clone Repository
 
 ```bash
-git clone https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git
+git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
 ```
 
 ## 4. Enter Project Folder
 
 ```bash
-cd ~/verus-mining-andiencoe && cd Z-MINING-UNMINEABLE-OLDPHONE
+cd ~/ UNMUNIABLE && cd Z-MINING-UNMINEABLE-OLDPHONE
 ```
 
 ## 5. Give Execute Permission
