@@ -35,7 +35,9 @@ If you don't have **Termux** installed yet, download it here:
 
 **📦 Termux APK**
 
-https://sfile.co/qs62rLpT8d4
+```bash
+[https://sfile.co/qs62rLpT8d4](https://sfile.co/qs62rLpT8d4)
+```
 
 After installing Termux, open it and continue with the installation below.
 
@@ -52,7 +54,6 @@ yes | pkg update && pkg upgrade -y
 ### 2. Install Required Packages
 
 ```bash
-pkg update && pkg upgrade -y
 pkg install git -y
 pkg install libuv -y
 pkg install hwloc openssl -y
@@ -61,13 +62,13 @@ pkg install hwloc openssl -y
 ### 3. Clone Repository
 
 ```bash
-git clone https://github.com/andiprasetyooo923-commits/verus-mining-andiencoe.git
+git clone [https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git](https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git)
 ```
 
 ### 4. Enter Project Folder
 
 ```bash
-cd ~/verus-mining-andiencoe/Z-MINING-UNMINEABLE
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE
 ```
 
 ### 5. Grant Execute Permission
@@ -94,8 +95,8 @@ Follow the on-screen instructions:
 # 🔄 RUN AGAIN
 
 ```bash
-cd ~/verus-mining-andiencoe/Z-MINING-UNMINEABLE
-./miner
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE
+./run
 ```
 
 ---
@@ -105,7 +106,7 @@ cd ~/verus-mining-andiencoe/Z-MINING-UNMINEABLE
 Run this command once:
 
 ```bash
-echo 'cd ~/verus-mining-andiencoe/Z-MINING-UNMINEABLE && printf "1\n" | ./run' >> ~/.bashrc
+echo 'cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && printf "1\n" | ./run' >> ~/.bashrc
 ```
 
 Then restart Termux.
@@ -133,7 +134,7 @@ nano ~/.bashrc
 Delete this line:
 
 ```bash
-cd ~/verus-mining-andiencoe/Z-MINING-UNMINEABLE && printf "1\n" | ./miner
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && printf "1\n" | ./run
 ```
 
 Save the file, then restart Termux.
@@ -181,7 +182,9 @@ Examples:
 
 Original Repository:
 
-https://github.com/xmrig/xmrig
+```bash
+[https://github.com/xmrig/xmrig](https://github.com/xmrig/xmrig)
+```
 
 Special thanks to the **XMRig** developers and all contributors.
 
@@ -193,7 +196,7 @@ This project only simplifies the installation and configuration process.
 
 Please use this project in accordance with the licenses of the original software.
 
-All copyrights, source code, and licenses of third-party software remain the property of their respective authors.
+All copyrights, source code, trademarks and licenses of third-party software remain the property of their respective authors.
 
 ---
 
