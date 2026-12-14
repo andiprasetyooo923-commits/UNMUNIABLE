@@ -282,7 +282,7 @@ Bahasa Indonesia:
 After the first setup, simply run:
 
 ```bash
-cd ~/verus-mining-andiencoe && cd Z-MINING-UNMINEABLE-OLDPHONE
+cd ~/UNMUNIABLE && cd Z-MINING-UNMINEABLE-OLDPHONE
 ./run.sh
 ```
 
@@ -317,7 +317,7 @@ Auto Start can automatically launch the miner when a new Termux shell starts.
 Run this command once:
 
 ```bash
-echo 'cd ~/verus-mining-andiencoe && cd Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh' >> ~/.bashrc
+echo 'cd ~/UNMUNIABLE && cd Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh' >> ~/.bashrc
 ```
 
 Then restart Termux.
@@ -348,7 +348,7 @@ nano ~/.bashrc
 Remove this line:
 
 ```bash
-cd ~/verus-mining-andiencoe && cd Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh
+cd ~/UNMUNIABLE && cd Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh
 ```
 
 Save the file and restart Termux.
