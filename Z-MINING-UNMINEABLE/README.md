@@ -42,7 +42,7 @@ yes | pkg update && pkg upgrade -y && pkg install git libuv hwloc openssl -y
 * **Step 2 — Clone Repository:**
 
 ```bash
-git clone [https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git](https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git)
+git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git && cd UNMUNIABLE && cd Z-MINING-UNMINEABLE
 ```
 
 * **Step 3 — Enter Folder, Set Permissions & Launch:**
