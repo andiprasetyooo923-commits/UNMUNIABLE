@@ -35,15 +35,21 @@ CPU Mining package on **Android / Termux**.
 
 * **Step 1 — Update Termux & Install Packages:**
 
-    yes | pkg update && pkg upgrade -y && pkg install git libuv hwloc openssl -y
+```bash
+yes | pkg update && pkg upgrade -y && pkg install git libuv hwloc openssl -y
+```
 
 * **Step 2 — Clone Repository:**
 
-    git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
+```bash
+git clone [https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git](https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git)
+```
 
 * **Step 3 — Enter Folder, Set Permissions & Launch:**
 
-    cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && chmod +x UNMINEABLE run && ./run
+```bash
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && chmod +x UNMINEABLE run && ./run
+```
 
 * **First-Run Prompts:**
   * Enter Coin Code (UPPERCASE, e.g., `TRX`, `DOGE`, `LTC`)
@@ -55,26 +61,37 @@ CPU Mining package on **Android / Termux**.
 
 ## 🔄 MANUAL RUN
 
-    cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && ./run
+```bash
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && ./run
+```
 
 ---
 
-## ⚡ AUTO START ON TERMUX LAUNCH
+## ⚡ ENABLE AUTO START (OPTIONAL)
 
-* **Enable Auto Start (run once after completing first-run setup):**
+*(Complete **First-Run Prompts** first before enabling Auto Start)*
 
-    echo 'cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && printf "1\n" | ./run' >> ~/.bashrc
+```bash
+echo 'cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && printf "1\n" | ./run' >> ~/.bashrc
+```
 
-* Restart Termux completely to apply.
-* **Disable Auto Start:**
+*(Restart Termux completely to apply).*
 
-    nano ~/.bashrc
+---
 
-  *(Remove the line above, save, and restart Termux).*
+## ❌ DISABLE AUTO START
+
+```bash
+nano ~/.bashrc
+```
+
+*(Remove the line `cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && printf "1\n" | ./run`, save with `CTRL + X` → `Y` → `Enter`, then restart Termux).*
 
 * **Verify Auto Start Removed:**
 
-    grep "Z-MINING-UNMINEABLE" ~/.bashrc
+```bash
+grep "Z-MINING-UNMINEABLE" ~/.bashrc
+```
 
 ---
 
