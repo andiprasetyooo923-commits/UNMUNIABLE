@@ -1,228 +1,97 @@
 # ⛏️ Z-MINING-UNMINEABLE
 
-Easy CPU Mining on **Android / Termux** using **unMineable (RandomX)**.
+CPU Mining package on **Android / Termux**.
 
-✅ **Created by:** ANDI ENCOE  
-✅ **Telegram:** https://t.me/AndiENCOE
+* **Created by:** ANDI ENCOE
+* **Telegram:** https://t.me/AndiENCOE
+* **Support (TRX):** `THbREaD5o9Ru48PpELKZngjW4NPpLzbp34`
 
 ---
 
-## ✨ FEATURES
+## ✨ KEY CAPABILITIES
 
-- ✅ Easy setup and configuration
-- ✅ Supports unMineable RandomX
-- ✅ Supports multiple cryptocurrencies
-- ✅ Adjustable CPU core usage
-- ✅ Custom worker/device name
-- ✅ Lightweight and easy to use
-- ✅ Ready to run on Termux
+* Multi-coin RandomX mining support
+* Adjustable CPU core allocation
+* Custom worker / device naming
+* Lightweight terminal launcher
 
 ---
 
 ## 📋 REQUIREMENTS
 
-- Android phone (2 GB RAM or higher recommended)
-- Latest version of Termux
-- Stable internet connection
-- RandomX-compatible CPU
-- Disable Battery Saver / Battery Optimization for Termux
+* **Device:** Android phone (2 GB RAM or higher recommended)
+* **Environment:** Latest Termux (Disable Battery Saver / Battery Optimization)
+* **Network:** Stable internet connection
 
 ---
 
-# 📥 DOWNLOAD TERMUX
+## 📥 DOWNLOAD TERMUX
 
-If you don't have **Termux** installed yet, download it here:
-
-**📦 Termux APK**
-
-```bash
-[https://sfile.co/qs62rLpT8d4](https://sfile.co/qs62rLpT8d4)
-```
-
-After installing Termux, open it and continue with the installation below.
+* **Termux APK:** https://sfile.co/qs62rLpT8d4
 
 ---
 
-# 🚀 INSTALLATION
+## 🚀 INSTALLATION & FIRST RUN
 
-### 1. Update Termux
+* **Step 1 — Update Termux & Install Packages:**
 
-```bash
-yes | pkg update && pkg upgrade -y
-```
+    yes | pkg update && pkg upgrade -y && pkg install git libuv hwloc openssl -y
 
-### 2. Install Required Packages
+* **Step 2 — Clone Repository:**
 
-```bash
-pkg install git -y
-pkg install libuv -y
-pkg install hwloc openssl -y
-```
+    git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
 
-### 3. Clone Repository
+* **Step 3 — Enter Folder, Set Permissions & Launch:**
 
-```bash
-git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
+    cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && chmod +x UNMINEABLE run && ./run
 
-```
-
-### 4. Enter Project Folder
-
-```bash
-cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE
-```
-
-### 5. Grant Execute Permission
-
-```bash
-chmod +x UNMINEABLE run
-```
-
-### 6. Start Mining
-
-```bash
-./run
-```
-
-Follow the on-screen instructions:
-
-- Coin Code (UPPERCASE)
-- Wallet Address
-- Worker Name
-- CPU Core Count
+* **First-Run Prompts:**
+  * Enter Coin Code (UPPERCASE, e.g., `TRX`, `DOGE`, `LTC`)
+  * Enter Wallet Address
+  * Enter Worker Name
+  * Enter CPU Core Count
 
 ---
 
-# 🔄 RUN AGAIN
+## 🔄 MANUAL RUN
 
-```bash
-cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE
-./run
-```
+    cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && ./run
 
 ---
 
-# 🚀 AUTO START
+## ⚡ AUTO START ON TERMUX LAUNCH
 
-Run this command once:
+* **Enable Auto Start (run once after completing first-run setup):**
 
-```bash
-echo 'cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && printf "1\n" | ./run' >> ~/.bashrc
-```
+    echo 'cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && printf "1\n" | ./run' >> ~/.bashrc
 
-Then restart Termux.
+* Restart Termux completely to apply.
+* **Disable Auto Start:**
 
----
+    nano ~/.bashrc
 
-# 🛑 STOP MINING
+  *(Remove the line above, save, and restart Termux).*
 
-Press:
+* **Verify Auto Start Removed:**
 
-```text
-CTRL + C
-```
+    grep "Z-MINING-UNMINEABLE" ~/.bashrc
 
 ---
 
-# ❌ DISABLE AUTO START
+## 🛑 STOP & OPERATIONAL NOTES
 
-Open:
-
-```bash
-nano ~/.bashrc
-```
-
-Delete this line:
-
-```bash
-cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE && printf "1\n" | ./run
-```
-
-Save the file, then restart Termux.
-
-Check whether Auto Start has been removed:
-
-```bash
-grep "Z-MINING-UNMINEABLE" ~/.bashrc
-```
-
-If there is no output, Auto Start has been successfully disabled.
+* **Stop Miner:** Press `CTRL + C`
+* **Supported Coin Examples:** `LTC`, `DOGE`, `TRX`, `SHIB`, `XRP`, `USDT`, `ADA`, `SOL`, `XMR`
+* **Operational Checkpoints:**
+  * Use UPPERCASE coin codes
+  * Leave at least 1 CPU core free for system stability
+  * Stop mining if the phone overheats and avoid prolonged mining while charging
 
 ---
 
-# 💰 SUPPORTED COINS
+## ⚠️ DISCLAIMER & DEVELOPER
 
-Examples:
-
-- LTC
-- DOGE
-- TRX
-- SHIB
-- XRP
-- USDT
-- ADA
-- SOL
-- XMR
-
-...and many more cryptocurrencies supported by **unMineable**.
-
----
-
-# ⚠️ NOTES
-
-- Use **UPPERCASE** coin codes.
-- Leave at least **1 CPU core** free.
-- Stop mining if the phone becomes too hot.
-- Avoid mining while charging for long periods.
-
----
-
-# 📚 SOURCE
-
-**Mining Software:** XMRig
-
-Original Repository:
-
-```bash
-[https://github.com/xmrig/xmrig](https://github.com/xmrig/xmrig)
-```
-
-Special thanks to the **XMRig** developers and all contributors.
-
-This project only simplifies the installation and configuration process.
-
----
-
-# ⚠️ DISCLAIMER
-
-Please use this project in accordance with the licenses of the original software.
-
-All copyrights, source code, trademarks and licenses of third-party software remain the property of their respective authors.
-
----
-
-# ❤️ SUPPORT THE PROJECT
-
-If you'd like to support this project, you can send a donation to:
-
-**TRON (TRX)**
-
-```text
-THbREaD5o9Ru48PpELKZngjW4NPpLzbp34
-```
-
-Thank you for your support! 🙏
-
----
-
-# 👤 CREATOR
-
-**ANDI ENCOE**
-
-**Telegram:** https://t.me/AndiENCOE
-
----
-
-# ⛏️ Z-MINING-UNMINEABLE
-
-**Easy CPU Mining on Android / Termux**
+* **Disclaimer:** Provided for educational and personal use. Third-party components remain subject to their respective licenses. The creator is not responsible for hardware damage, overheating, or misuse.
+* **Support (TRX):** `THbREaD5o9Ru48PpELKZngjW4NPpLzbp34`
+* **Developer:** ANDI ENCOE
+* **Telegram:** https://t.me/AndiENCOE
