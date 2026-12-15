@@ -44,7 +44,7 @@ yes | pkg update && pkg upgrade -y && pkg install git -y
 * **Step 2 — Clone Repository:**
 
 ```bash
-cd ~ && rm -rf UNMUNIABLE && git clone [https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git](https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git)
+cd ~ && rm -rf UNMUNIABLE && git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git && cd  Z-MINING-UNMINEABLE-OLDPHONE
 ```
 
 * **Step 3 — Launch:**
