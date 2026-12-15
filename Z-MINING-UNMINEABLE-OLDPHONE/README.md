@@ -37,15 +37,21 @@ CPU Mining package on **Android / Termux**.
 
 * **Step 1 — Update Termux & Install Git:**
 
-    yes | pkg update && pkg upgrade -y && pkg install git -y
+```bash
+yes | pkg update && pkg upgrade -y && pkg install git -y
+```
 
 * **Step 2 — Clone Repository:**
 
-    cd ~ && rm -rf UNMUNIABLE && git clone https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git
+```bash
+cd ~ && rm -rf UNMUNIABLE && git clone [https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git](https://github.com/andiprasetyooo923-commits/UNMUNIABLE.git)
+```
 
 * **Step 3 — Launch:**
 
-    cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE && chmod +x run.sh && ./run.sh
+```bash
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE && chmod +x run.sh && ./run.sh
+```
 
 * **First-Run Prompts:**
   * Wait for initial environment preparation to complete (do not close Termux or press `CTRL + C`)
@@ -56,16 +62,20 @@ CPU Mining package on **Android / Termux**.
 
 ## 🔄 MANUAL RUN
 
-    cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE && ./run.sh
+```bash
+cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE && ./run.sh
+```
 
 ---
 
 ## 🎛️ MENU OVERVIEW
 
-    [1] START MINING
-    [2] CHANGE SETTINGS
-    [3] CHANGE LANGUAGE
-    [0] EXIT
+```bash
+[1] START MINING
+[2] CHANGE SETTINGS
+[3] CHANGE LANGUAGE
+[0] EXIT
+```
 
 * **1:** Start mining with saved settings
 * **2:** Update coin, wallet, worker, CPU cores, or pool
@@ -74,22 +84,31 @@ CPU Mining package on **Android / Termux**.
 
 ---
 
-## ⚡ AUTO START ON TERMUX LAUNCH
+## ⚡ ENABLE AUTO START (OPTIONAL)
 
-* **Enable Auto Start (run once after completing first-run setup):**
+*(Complete **First-Run Prompts** first before enabling Auto Start)*
 
-    echo 'cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh' >> ~/.bashrc
+```bash
+echo 'cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh' >> ~/.bashrc
+```
 
-* Restart Termux completely to apply.
-* **Disable Auto Start:**
+*(Restart Termux completely to apply).*
 
-    nano ~/.bashrc
+---
 
-  *(Remove the line above, save, and restart Termux).*
+## ❌ DISABLE AUTO START
+
+```bash
+nano ~/.bashrc
+```
+
+*(Remove the line `cd ~/UNMUNIABLE/Z-MINING-UNMINEABLE-OLDPHONE && printf "1\n" | ./run.sh`, save with `CTRL + X` → `Y` → `Enter`, then restart Termux).*
 
 * **Verify Auto Start Removed:**
 
-    grep "Z-MINING-UNMINEABLE-OLDPHONE" ~/.bashrc
+```bash
+grep "Z-MINING-UNMINEABLE-OLDPHONE" ~/.bashrc
+```
 
 ---
 
@@ -111,3 +130,4 @@ CPU Mining package on **Android / Termux**.
 * **Support (TRX):** `THbREaD5o9Ru48PpELKZngjW4NPpLzbp34`
 * **Developer:** ANDI ENCOE
 * **Telegram:** https://t.me/AndiENCOE
+* 
